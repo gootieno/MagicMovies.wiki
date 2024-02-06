@@ -1,3 +1,11 @@
+## Feature: User Accounts and Profiles
+- [ ] As a first-time user, I want to easily register for an account using my email, so that I can keep track of my scores and preferences.
+
+- [ ] As a returning user, I want to log into my account, so that I can access my personalized settings and game history.
+
+- [ ] As a user, I want to view my past trivia scores and achievements in my profile, so that I can see my progress over time.
+
+
 ## Feature: Movie Countdown
 - [ ] As a Disney movie enthusiast, I want to see a list of upcoming Disney movies, so that I know what’s coming out soon.
 
@@ -11,13 +19,6 @@
 - [ ] As a competitive user, I want each trivia question to have a timer, so that the game is more challenging and engaging.
 
 - [ ] As a social player, I want to share my trivia scores on social media, so that I can challenge my friends to beat my score.
-
-## Feature: User Accounts and Profiles
-- [ ] As a first-time user, I want to easily register for an account using my email, so that I can keep track of my scores and preferences.
-
-- [ ] As a returning user, I want to log into my account, so that I can access my personalized settings and game history.
-
-- [ ] As a user, I want to view my past trivia scores and achievements in my profile, so that I can see my progress over time.
 
 ## Feature: Leaderboards
 - [ ] As a competitive player, I want to see a leaderboard for each trivia category, so that I know how I rank against other players.
