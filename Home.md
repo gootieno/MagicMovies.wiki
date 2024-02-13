@@ -10,3 +10,4 @@ This project aims to engage Disney fans with a dynamic countdown to upcoming mov
 * Leaderboards to see top scores among all players.
 
 ## API Documentation
+The API documentation for this application can be found [here](https://github.com/gootieno/MagicMovies/wiki/API-Documentation)
