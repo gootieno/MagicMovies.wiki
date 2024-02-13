@@ -11,3 +11,6 @@ This project aims to engage Disney fans with a dynamic countdown to upcoming mov
 
 ## API Documentation
 The API documentation for this application can be found [here](https://github.com/gootieno/MagicMovies/wiki/API-Documentation)
+
+## User Stories
+The User stories for this application can be found [here]()
